@@ -1,0 +1,40 @@
+{
+  "schema": "nous.energy.artifact-catalog.v1",
+  "as_of": "2026-12-13 America/Detroit",
+  "repository": "nousentllc/VPP-Integration",
+  "default_branch_commit_before_reconciliation": "ccc8cf94d4286ddd7ec4e396e8ff774e4c493dc4",
+  "scope": "PDF, TeX, DOC/DOCX and bibliography inventory; explicitly named branch variants. Not a whole-repository mirror or proof replay.",
+  "main_artifacts": [
+    {
+      "path": "Two-Layer_VPP_Architecturev2.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df4b82902e71825ed4d8e3ed98f24dacbac0f7d2",
+      "size": 75375,
+      "url": "https://api.github.com/repos/nousentllc/VPP-Integration/git/blobs/df4b82902e71825ed4d8e3ed98f24dacbac0f7d2",
+      "ref": "ccc8cf94d4286ddd7ec4e396e8ff774e4c493dc4",
+      "branch": "main"
+    },
+    {
+      "path": "references.bib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a63c72bf1059b0a4912348fb88d8880ae59b76b",
+      "size": 2639,
+      "url": "https://api.github.com/repos/nousentllc/VPP-Integration/git/blobs/3a63c72bf1059b0a4912348fb88d8880ae59b76b",
+      "ref": "ccc8cf94d4286ddd7ec4e396e8ff774e4c493dc4",
+      "branch": "main"
+    }
+  ],
+  "additional_unique_branch_artifacts": [],
+  "new_preserved_artifacts": [],
+  "compilation_gaps": [
+    {
+      "source_path": "Two-Layer_VPP_Architecturev2.tex",
+      "status": "not_rebuilt",
+      "reason": "! LaTeX Error: File `algorithm.sty' not found.",
+      "exit_code": 12
+    }
+  ],
+  "historical_rule": "Preservation is not endorsement or supersession. Private drafts retain their original privacy."
+}
