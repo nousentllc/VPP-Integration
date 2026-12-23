@@ -1,5 +1,33 @@
 # The Two-Layer VPP Architecture: A Unified Energy Valuation Framework (UEVF) Approach
 
+## Research guide
+
+Reviewed 23 December 2026 · [Source revision 22d04f3eb](https://github.com/nousentllc/VPP-Integration/tree/22d04f3eb88baa174a417ae1b184aac2a2d95d65)
+
+### Manuscript and publication
+
+[The Two-Layer VPP Architecture](Two-Layer_VPP_Architecturev2.tex) is available as manuscript source. The [catalog](docs/ARTIFACT_CATALOG.md) records the gap in compiled coverage.
+
+### Findings and implications
+
+The proposed baseline conditions demand on price before measuring dispatch. That separates ordinary price response from extra capacity a virtual power plant can deliver on request.
+
+### Verification and Lean coverage
+
+The manuscript derives a marginal procurement rule under stated cost and reliability assumptions. This repository contains no Lean proof files.
+
+### Negative results and counterexamples
+
+Crediting all load reduction during an expensive hour can count the same response twice.
+
+### Open questions
+
+Does measured incremental response survive a holdout test during sustained winter stress?
+
+### Versions and reproduction
+
+Reconstruct the price-conditioned baseline first, then compare dispatch and incremental reliability value. [Recorded file identities](docs/artifact-manifest-2026-12-13.json)
+
 ## Manuscripts and preservation · December 13, 2026
 
 [Manuscript and PDF catalog](docs/ARTIFACT_CATALOG.md) · [File identities and compilation gaps](docs/artifact-manifest-2026-12-13.json).
